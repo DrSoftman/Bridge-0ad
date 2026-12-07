@@ -1,0 +1,7 @@
+{
+    "name": "bridges-0ad",
+    "label": "Bridge Mod",
+    "version": "0.1",
+    "description": "Experimental bridge structures.",
+    "dependencies": ["0ad"]
+}

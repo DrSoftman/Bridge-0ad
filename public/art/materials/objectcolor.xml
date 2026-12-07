@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<material>
+  <required_texture name="baseTex"/>
+  <shader pass="main" effect="model">
+    <define name="USE_OBJECTCOLOR" value="1"/>
+  </shader>
+  <shader pass="shadow_caster" effect="model_solid"/>
+  <shader pass="silhouette_occluder" effect="model_solid"/>
+  <shader pass="silhouette_caster" effect="model_silhouette_caster"/>
+  <shader pass="reflections" effect="model_reflections">
+    <define name="USE_OBJECTCOLOR" value="1"/>
+  </shader>
+  <shader pass="refractions" effect="model">
+    <define name="USE_OBJECTCOLOR" value="1"/>
+  </shader>
+  <shader pass="wireframe" effect="model_wireframe">
+    <define name="USE_OBJECTCOLOR" value="1"/>
+  </shader>
+  <shader pass="wireframe_solid" effect="model_wireframe_solid"/>
+</material>
