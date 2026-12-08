@@ -6,11 +6,11 @@
     <variant name="bridge edge wooden">
       <mesh>meshes/bridge_edge_wooden.dae</mesh>
       <textures>
-        <texture file="textures/bridge_edge_wooden.png" name="baseTex"/>
-        <texture file="textures/skins/default_norm.png" name="normTex"/>
-        <texture file="textures/skins/null_black.dds" name="specTex"/>
+        <texture file="bridge_edge_wooden.png" name="baseTex"/>
+        <texture file="skins/default_norm.png" name="normTex"/>
+        <texture file="skins/null_black.dds" name="specTex"/>
       </textures>
     </variant>
   </group>
-  <material>material/no_trans_norm_spec.xml</material>
+  <material>no_trans_norm_spec.xml</material>
 </actor>
