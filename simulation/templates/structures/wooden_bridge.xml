@@ -9,7 +9,18 @@
   <VisualActor>
     <Actor>structures/bridges/bridge_edge_wooden.xml</Actor>
   </VisualActor>
+  
+  <Cost>
+    <BuildTime>30</BuildTime>
+    <Resources>
+      <wood>100</wood>
+    </Resources>
+  </Cost>
 
+  <Health>
+    <Max>1000</Max>
+  </Health>
+  
   <Footprint>
     <Square width="20.0" depth="4.0"/>
   </Footprint>
