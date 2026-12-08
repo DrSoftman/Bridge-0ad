@@ -10,6 +10,14 @@
     <Actor>structures/bridges/bridge_edge_wooden.xml</Actor>
   </VisualActor>
 
+  <Footprint>
+    <Square width="20.0" depth="4.0"/>
+  </Footprint>
+
+  <Obstruction>
+    <Static width="20.0" depth="4.0"/>
+  </Obstruction>
+
   <BuildRestrictions>
     <PlacementType>land-shore</PlacementType>
     <Territory>own ally neutral</Territory>
@@ -17,4 +25,3 @@
   </BuildRestrictions>
 
 </Entity>
-
