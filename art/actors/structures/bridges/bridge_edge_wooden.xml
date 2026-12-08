@@ -6,7 +6,7 @@
     <variant name="bridge edge wooden">
       <mesh>bridge_edge_wooden.dae</mesh>
       <textures>
-        <texture file="../bridge_edge_wooden.png" name="baseTex"/>
+        <texture file="bridge_edge_wooden.png" name="baseTex"/>
         <texture file="default_norm.png" name="normTex"/>
         <texture file="null_black.dds" name="specTex"/>
       </textures>
