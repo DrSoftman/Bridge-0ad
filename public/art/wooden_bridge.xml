@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Entity parent="template_structure">
+
+  <Identity>
+    <Civ>gaia</Civ>
+    <GenericName>Wooden Bridge</GenericName>
+  </Identity>
+
+  <Cost>
+    <BuildTime>30</BuildTime>
+    <Resources>
+      <wood>100</wood>
+    </Resources>
+  </Cost>
+
+  <Health>
+    <Max>1000</Max>
+  </Health>
+
+  <VisualActor>
+    <Actor>structures/bridges/bridge_edge_wooden.xml</Actor>
+  </VisualActor>
+
+  <Footprint>
+    <Square width="20.0" depth="4.0"/>
+  </Footprint>
+
+  <Obstruction>
+    <Static width="20.0" depth="4.0"/>
+  </Obstruction>
+
+</Entity>
