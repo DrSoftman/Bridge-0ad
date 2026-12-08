@@ -1,11 +1,20 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Entity parent="template_structure_civic_house_big">
+
   <Identity>
-    <Civ>athen</Civ>
-    <SpecificName>Wooden bridge</SpecificName>
+    <Civ>gaia</Civ>
+    <GenericName>Wooden Bridge</GenericName>
   </Identity>
+
   <VisualActor>
     <Actor>structures/bridges/bridge_edge_wooden.xml</Actor>
   </VisualActor>
+
+  <BuildRestrictions>
+    <PlacementType>land-shore</PlacementType>
+    <Territory>own ally neutral</Territory>
+    <Category>Structure</Category>
+  </BuildRestrictions>
+
 </Entity>
 
