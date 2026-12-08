@@ -18,7 +18,7 @@
   </Health>
 
   <VisualActor>
-    <Actor>structures/bridges/bridge_edge_wooden.xml</Actor>
+    <Actor>../../../bridge_edge_wooden.xml</Actor>
   </VisualActor>
 
   <Footprint>

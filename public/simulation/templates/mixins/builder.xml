@@ -38,6 +38,7 @@
       structures/{civ}/theater
       structures/{civ}/tachara
       structures/{civ}/wonder
+      structures/{civ}/wooden_bridge
     </Entities>
   </Builder>
   <Identity>
