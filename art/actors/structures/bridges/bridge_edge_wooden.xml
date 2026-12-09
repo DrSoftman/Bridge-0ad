@@ -4,7 +4,7 @@
   <castshadow/>
   <group>
     <variant name="bridge edge wooden">
-      <mesh>bridge_edge_wooden.dae</mesh>
+      <mesh>bridge_edge_wooden1.dae</mesh>
       <textures>
         <texture file="bridge_edge_wooden.png" name="baseTex"/>
         <texture file="default_norm.png" name="normTex"/>
