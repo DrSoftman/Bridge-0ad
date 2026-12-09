@@ -22,11 +22,11 @@
   </Health>
   
   <Footprint>
-    <Square width="20.0" depth="4.0"/>
+    <Square width="64.0" depth="4.0"/>
   </Footprint>
 
   <Obstruction>
-    <Static width="20.0" depth="4.0"/>
+    <Static width="64.0" depth="4.0"/>
   </Obstruction>
 
   <BuildRestrictions>
