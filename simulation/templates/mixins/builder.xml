@@ -38,7 +38,7 @@
       structures/{civ}/theater
       structures/{civ}/tachara
       structures/{civ}/wonder
-      structures/wooden_bridge
+      structures/wooden_bridge <!-- adds wooden bridge building to the build menu in game -->
     </Entities>
   </Builder>
   <Identity>
