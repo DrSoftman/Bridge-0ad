@@ -67,7 +67,7 @@ Wooden Bridge Actor
 
 The bridge currently has a long, narrow footprint intended to represent a bridge crossing. Its placement restrictions allow construction on land-shore terrain.
 
-The structure also references the standard `fndn_1x1.xml` foundation actor. I am planning in the future for a custom foundation that has a greater length, so please feel free contribute.
+The structure also references the standard `fndn_1x1.xml` foundation actor. I am planning in the future for a custom foundation that has a greater length, so please feel free to contribute.
 
 The current implementation establishes the basic structure and visual connections. More work may be needed to ensure that placement, foundations, and unit pathfinding behave as expected for a functional bridge.
 
