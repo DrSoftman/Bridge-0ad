@@ -8,6 +8,7 @@
 
   <VisualActor>
     <Actor>structures/bridges/bridge_edge_wooden.xml</Actor>
+    <FoundationActor>structures/fndn_1x1.xml</FoundationActor> <!-- TODO: Create a new custom fndn file with greater length. Probably around 15 I guess... -->
   </VisualActor>
   
   <Cost>
